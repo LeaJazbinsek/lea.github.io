@@ -259,7 +259,7 @@
   }
 }
 
-/* Balloon stickers: each hover over the name releases the next photo of Lea.
+/* Balloon stickers: each hover over the name (or tap, on touch screens) releases the next photo of Lea.
    It inflates, floats like a balloon, and pops after 2 seconds. At most two are out at once. */
 (() => {
   const name = document.querySelector(".top .name");
@@ -303,5 +303,11 @@
     setTimeout(() => pop(b), 2000);
   };
 
-  name.addEventListener("mouseenter", release);
+  // Mouse: hover releases a balloon. Phone and tablet: a tap on the name does.
+  name.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") release(); });
+  name.addEventListener("click", (e) => {
+    if (matchMedia("(hover: hover)").matches) return;
+    if (name.getAttribute("href") === "#") e.preventDefault();
+    release();
+  });
 })();
