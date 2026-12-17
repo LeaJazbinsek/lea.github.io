@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lea Jazbinšek — portfolio</title>
+  <meta name="claude:search" content="Portfolio website of a visual designer: a project grid with filters, case-study pages for identity, pattern, photography, poster, editorial and app design work, an about section with CV, and contact details. Clean editorial layout on a light ground with large images, switchable between Slovenian and English.">
+  <meta name="description" content="Lea Jazbinšek, vizualna oblikovalka. Identitete, vzorci, plakati, fotografija in digitalno oblikovanje.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="name" href="#">Lea Jazbinšek</a>
+    <nav>
+      <a href="#delo" data-i18n="nav.work">Delo</a>
+      <a href="sketchbook.html" data-i18n="nav.sketch">Skicirka</a>
+      <a href="#o-meni" data-i18n="nav.about">O meni</a>
+      <a href="#kontakt" data-i18n="nav.contact">Kontakt</a>
+      <button id="lang" type="button" aria-label="Switch language">EN</button>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-text">
+        <h1 data-i18n="hero.title">Vizualna oblikovalka s socioantropološkim ozadjem.</h1>
+        <p data-i18n="hero.text">Sem Lea, magistrska študentka grafičnih in interaktivnih komunikacij na NTF. Diplomirala sem iz etnologije in kulturne antropologije ter sociologije, od koder prinašam zanimanje za ljudi. Oblikujem identitete, vzorce, plakate in tiskovine, včasih pa poprimem tudi za fotoaparat.</p>
+        <p class="hero-links"><a href="#delo" data-i18n="hero.cta">Poglej delo</a><a href="#kontakt" data-i18n="hero.cta2">Piši mi</a></p>
+      </div>
+    </section>
+
+    <section id="delo" class="work">
+      <div class="work-head">
+        <h2 data-i18n="nav.work">Delo</h2>
+        <div class="filters" id="filters" role="group" aria-label="Filter"></div>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section id="o-meni" class="about">
+      <h2 data-i18n="nav.about">O meni</h2>
+      <div class="about-cols">
+        <div class="bio">
+          <p data-i18n="about.p1">Uživam v tem, da bolj ali manj kompleksne ideje prevedem v preproste rešitve po meri ljudi. Antropologija in sociologija sta me naučili opazovati ljudi in razumeti, zakaj se vedejo, kot se. To prenašam v oblikovanje.</p>
+          <p data-i18n="about.p2">Rada delam v ekipah, kjer se poslušamo in izboljšujemo. Govorim slovensko in angleško, leto pa sem živela na Japonskem, zato se znajdem tudi v jeziku dežele vzhajajočega sonca 😉🌸</p>
+          <p class="cv-links">
+            <a href="files/Lea-Jazbinsek-CV-SLO.pdf" target="_blank" rel="noopener">CV (SLO, PDF)</a>
+            <a href="files/Lea-Jazbinsek-CV-ENG.pdf" target="_blank" rel="noopener">CV (ENG, PDF)</a>
+          </p>
+        </div>
+        <div class="cv" id="cv"></div>
+      </div>
+    </section>
+  </main>
+
+  <main id="project" hidden></main>
+
+  <footer id="kontakt" class="contact">
+    <h2 data-i18n="contact.title">Stopiva v stik.</h2>
+    <a class="mail" href="mailto:lea.jazbinsek01@gmail.com">lea.jazbinsek01@gmail.com</a>
+    <p class="contact-row">
+      <a href="tel:+38651836776">+386 51 836 776</a>
+      <a href="https://www.linkedin.com/in/lea-j-85064b138/" target="_blank" rel="noopener">LinkedIn</a>
+    </p>
+    <p class="fine">© 2026 Lea Jazbinšek</p>
+  </footer>
+
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

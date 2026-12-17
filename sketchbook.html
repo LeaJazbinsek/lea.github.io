@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skicirka — Lea Jazbinšek</title>
+  <meta name="claude:search" content="Sketchbook page of a graphic design portfolio: two carousels of sketches and illustrations: a mixed-media sketchbook and pencil studies (Classics).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/sketchbook.css">
+</head>
+<body class="sketch-page">
+  <header class="top">
+    <a class="name" href="index.html">Lea Jazbinšek</a>
+    <nav>
+      <a href="index.html#delo" data-i18n="nav.work">Delo</a>
+      <a href="sketchbook.html" data-i18n="nav.sketch" aria-current="page">Skicirka</a>
+      <a href="index.html#o-meni" data-i18n="nav.about">O meni</a>
+      <a href="index.html#kontakt" data-i18n="nav.contact">Kontakt</a>
+      <button id="lang" type="button" aria-label="Switch language">EN</button>
+    </nav>
+  </header>
+
+  <main class="sketch">
+    <section class="gallery" aria-labelledby="sketch-title">
+      <div class="gallery-head">
+        <h1 id="sketch-title" data-i18n="nav.sketch">Skicirka</h1>
+        <p data-i18n="sketch.text">Tehnike: akvarel, tuš, voščenke, kaligrafija, digitalna risba …</p>
+      </div>
+      <div class="carousel" id="sketches" tabindex="0" aria-roledescription="carousel" aria-label="Skicirka"></div>
+    </section>
+
+  <section class="gallery classics" id="klasika" aria-labelledby="classics-title">
+    <div class="gallery-head">
+      <h2 id="classics-title" data-i18n="classics.title">Klasika</h2>
+      <p data-i18n="classics.text">Risbe s svinčnikom: mavčni odlitki, tihožitja in figure (speed sketching)</p>
+    </div>
+    <div class="carousel" id="classics" tabindex="0" aria-roledescription="carousel" aria-label="Klasika"></div>
+  </section>
+
+  <script src="js/sketches.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/sketchbook.js"></script>
+</body>
+</html>
